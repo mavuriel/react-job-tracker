@@ -44,8 +44,11 @@ export const Login = () => {
           label="Contraseña"
         />
 
-        <button type="submit">
-          {loading ? 'Solicitando ...' : 'Enviar acceso'}
+        <button
+          className="btn btn-wide"
+          type="submit"
+        >
+          {loading ? 'Iniciando...' : 'Iniciar sesion'}
         </button>
       </form>
     </div>
